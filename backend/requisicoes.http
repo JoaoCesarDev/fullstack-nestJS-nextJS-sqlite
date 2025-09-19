@@ -1,0 +1,22 @@
+GET http://localhost:3001/produtos
+
+
+#### Criação de um novo produto
+POST http://localhost:3001/produtos HTTP/1.1
+content-type: application/json
+
+{
+    "nome": "Specialized S-Works Tarmac",
+    "descricao": "Road bike de alta performance",
+    "preco": 4000.50
+}
+
+####
+PATCH  http://localhost:3001/produtos/2 HTTP/1.1
+content-type: application/json  
+
+{
+    "nome": "Specialized Epic",
+    "descricao": "Mountain bike de alta performance",
+    "preco": 120.75
+}
